@@ -1,0 +1,6 @@
+node_modules/
+dist/
+tests/shots/
+# Generated at build time; fetched listings must never enter git history.
+public/listings.json
+.env*

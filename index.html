@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Homes around St Anne's Park, Bristol</title>
+  <meta name="description" content="A 3D map of homes for sale within three miles of St Anne's Park, Bristol.">
+  <meta name="theme-color" content="#101a20">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+</head>
+<body>
+  <main id="map" aria-label="Map of homes for sale"></main>
+
+  <section id="panel" aria-label="Homes for sale">
+    <header>
+      <p id="demo" hidden>Demo data: these homes are invented</p>
+      <h1 id="title">Homes for sale</h1>
+      <p id="updated"></p>
+    </header>
+    <form id="filters" aria-label="Filters">
+      <label>Min price <select name="minPrice"></select></label>
+      <label>Max price <select name="maxPrice"></select></label>
+      <label>Bedrooms <select name="minBeds"></select></label>
+      <label>Type <select name="type"></select></label>
+    </form>
+    <div id="summary">
+      <p id="count" role="status"></p>
+      <button type="button" id="reset" hidden>Clear filters</button>
+    </div>
+    <ul id="results"></ul>
+  </section>
+
+  <button type="button" id="toggle" aria-controls="panel" aria-expanded="false">List and filters</button>
+
+  <dialog id="modal" aria-labelledby="modal-title"></dialog>
+  <noscript>This map needs JavaScript.</noscript>
+  <script type="module" src="./src/main.ts"></script>
+</body>
+</html>
