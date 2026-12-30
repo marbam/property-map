@@ -28,4 +28,4 @@ To add a provider, implement `Provider` in `scripts/providers/` and register it 
 
 ## Credits
 
-Map tiles from [OpenFreeMap](https://openfreemap.org), © [OpenMapTiles](https://www.openmaptiles.org/), data from [OpenStreetMap](https://www.openstreetmap.org/copyright). Drawn with [MapLibre GL JS](https://maplibre.org). Set in Bricolage Grotesque.
+Map tiles from [OpenFreeMap](https://openfreemap.org), © [OpenMapTiles](https://www.openmaptiles.org/), data from [OpenStreetMap](https://www.openstreetmap.org/copyright). Drawn with [MapLibre GL JS](https://maplibre.org). Set in Bricolage Grotesque. Full licence texts are in [third-party-licences.txt](public/third-party-licences.txt).
